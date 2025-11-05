@@ -1,0 +1,150 @@
+/* ===== Global Style ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8fafc;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* ===== Navbar Fix (Solid & Kontras) ===== */
+.navbar {
+  background: #002b80; /* Biru tua solid */
+  border-bottom: 3px solid #ffd700; /* Garis bawah emas */
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  transition: all 0.4s ease;
+}
+
+.navbar.scrolled {
+  background: #001f66; /* Biru lebih gelap saat scroll */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: #ffffff !important;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.nav-link {
+  position: relative;
+  color: #ffffff !important;
+  font-weight: 500;
+  margin-left: 10px;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #ffd700 !important;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #0055ff, #0099ff);
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.15), transparent 70%);
+  animation: rotate 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+}
+
+.hero .btn {
+  border-radius: 50px;
+  background-color: #ffd700;
+  color: #003366;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+  background-color: #fff;
+  color: #0044cc;
+  box-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+/* ===== Card Shadow Animations ===== */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Contact Hero ===== */
+.contact-hero {
+  height: 60vh;
+  background: linear-gradient(135deg, #0044cc, #007bff);
+  background-size: cover;
+  background-position: center;
+  padding-top: 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.15), transparent 70%);
+  animation: pulse 6s ease-in-out infinite;
+}
+
+.contact-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: linear-gradient(180deg, #00264d, #001a33);
+  color: #f1f1f1;
+}
