@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jurusan Teknik Komputer & Jaringan | SMK Bangun Nusa Bangsa</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f7faff;
+    }
+    .hero-tkj {
+      background: linear-gradient(rgba(0, 50, 150, 0.7), rgba(0, 50, 150, 0.8)),
+                  url('assets/img/lab-tkj.jpg') center/cover no-repeat;
+      min-height: 70vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero-tkj h1 {
+      font-weight: 700;
+    }
+    .info-card {
+      transition: all 0.3s ease;
+    }
+    .info-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+    .highlight {
+      background: linear-gradient(135deg, #007bff, #00c6ff);
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-building me-2 text-warning"></i>SMK Bangun Nusa Bangsa
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="contact.html">Kontak</a></li>
+          <li class="nav-item"><a class="nav-link" href="ppdb-info.html">PPDB</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Jurusan</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item active" href="jurusan-tkj.html">Teknik Komputer & Jaringan</a></li>
+              <li><a class="dropdown-item" href="jurusan-tkr.html">Teknik Kendaraan Ringan</a></li>
+              <li><a class="dropdown-item" href="jurusan-ak.html">Akuntansi</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-tkj">
+    <div class="container" data-aos="fade-up">
+      <h1 class="display-5 mb-3">Teknik Komputer & Jaringan (TKJ)</h1>
+      <p class="lead">Menjadi ahli di bidang jaringan komputer, sistem server, dan keamanan teknologi informasi.</p>
+    </div>
+  </section>
+
+  <!-- Deskripsi Jurusan -->
+  <section class="py-5">
+    <div class="container" data-aos="fade-up">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img src="assets/img/tkj.png.png" class="img-fluid rounded shadow" alt="Siswa TKJ">
+        </div>
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3 text-primary">Tentang Jurusan TKJ</h2>
+          <p>
+            Jurusan <strong>Teknik Komputer & Jaringan</strong> adalah salah satu program keahlian yang berfokus pada
+            penguasaan teknologi jaringan komputer, perangkat keras, serta administrasi sistem. 
+            Siswa akan dilatih untuk memahami instalasi jaringan LAN, WAN, server, hingga keamanan jaringan.
+          </p>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Praktik langsung di laboratorium jaringan modern</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Belajar konfigurasi router, switch, dan server</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Bekerjasama dengan industri IT dan ISP</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kompetensi -->
+  <section class="highlight py-5 text-light">
+    <div class="container text-center" data-aos="zoom-in">
+      <h2 class="fw-bold mb-4">Kompetensi yang Dipelajari</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="info-card p-4 bg-white text-dark rounded shadow-sm">
+            <i class="bi bi-hdd-network fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">Administrasi Jaringan</h5>
+            <p>Mengelola server, mengatur IP, dan mengonfigurasi jaringan LAN & WAN.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-card p-4 bg-white text-dark rounded shadow-sm">
+            <i class="bi bi-shield-lock fs-1 text-success mb-3"></i>
+            <h5 class="fw-bold">Keamanan Jaringan</h5>
+            <p>Mempelajari firewall, enkripsi data, serta perlindungan sistem jaringan.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-card p-4 bg-white text-dark rounded shadow-sm">
+            <i class="bi bi-laptop fs-1 text-danger mb-3"></i>
+            <h5 class="fw-bold">Teknisi Komputer</h5>
+            <p>Merakit, memperbaiki, dan melakukan pemeliharaan perangkat komputer.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prospek Kerja -->
+  <section class="py-5">
+    <div class="container" data-aos="fade-up">
+      <h2 class="fw-bold text-center mb-4">Peluang & Prospek Kerja</h2>
+      <p class="text-center mb-5">Lulusan TKJ memiliki peluang besar di dunia industri dan teknologi modern.</p>
+      <div class="row g-4 text-center">
+        <div class="col-md-3">
+          <div class="p-4 border rounded h-100 shadow-sm">
+            <i class="bi bi-server fs-1 text-primary mb-3"></i>
+            <h6 class="fw-bold">Administrator Jaringan</h6>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-4 border rounded h-100 shadow-sm">
+            <i class="bi bi-cloud-arrow-up fs-1 text-success mb-3"></i>
+            <h6 class="fw-bold">Teknisi IT / Cloud Engineer</h6>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-4 border rounded h-100 shadow-sm">
+            <i class="bi bi-laptop fs-1 text-danger mb-3"></i>
+            <h6 class="fw-bold">Teknisi Komputer</h6>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-4 border rounded h-100 shadow-sm">
+            <i class="bi bi-shield-lock fs-1 text-warning mb-3"></i>
+            <h6 class="fw-bold">Cyber Security Assistant</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-4">
+    <div class="container">
+      <p class="mb-1"><i class="bi bi-geo-alt"></i> Jl. Roda Pembangunan No.45, Karadenan, Kec. Cibinong, Kabupaten Bogor, Jawa Barat 16913</p>
+      <p class="mb-1"><i class="bi bi-telephone"></i> (0251)7555982</p>
+      <small>&copy; 2025 SMK Bangun Nusa Bangsa. All Rights Reserved.</small>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+    window.addEventListener("scroll", function() {
+      const navbar = document.querySelector(".navbar");
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>

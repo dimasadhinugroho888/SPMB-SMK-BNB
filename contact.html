@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | SMK Bangun Nusa Bangsa</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-building me-2 text-warning"></i>SMK Bangun Nusa Bangsa
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="contact-hero d-flex align-items-center text-center text-light">
+    <div class="container" data-aos="fade-up">
+      <h1 class="display-5 fw-bold mb-3">Hubungi Kami</h1>
+      <p class="lead">Kami siap mendengar pertanyaan, saran, dan kerjasama dari Anda.</p>
+    </div>
+  </header>
+
+  <!-- Contact Form -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <!-- Form -->
+        <div class="col-lg-6" data-aos="fade-right">
+          <h2 class="fw-bold mb-3">Kirim Pesan</h2>
+          <p class="text-muted mb-4">Isi formulir di bawah ini, dan kami akan segera merespons pesan Anda.</p>
+
+          <!-- FORM MENGIRIM KE EMAIL VIA FORMSPREE -->
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="mb-3">
+              <label class="form-label">Nama Lengkap</label>
+              <input type="text" name="nama" class="form-control p-3" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" name="_replyto" class="form-control p-3" placeholder="Masukkan email Anda" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Pesan</label>
+              <textarea name="pesan" class="form-control p-3" rows="4" placeholder="Tulis pesan Anda" required></textarea>
+            </div>
+            <button class="btn btn-warning w-100 py-2 fw-bold shadow" type="submit">Kirim Pesan</button>
+          </form>
+        </div>
+
+        <!-- Info Kontak -->
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="p-4 bg-light rounded shadow-sm">
+            <h5 class="fw-bold mb-3">Informasi Kontak</h5>
+            <p><i class="bi bi-geo-alt text-primary me-2"></i>Jl. Roda Pembangunan No.45, Karadenan, Cibinong, Bogor, Jawa Barat 16913</p>
+            <p><i class="bi bi-telephone text-primary me-2"></i>(0251) 7555982</p>
+            <p><i class="bi bi-envelope text-primary me-2"></i>info@smkbangunnusabangsabogor.sch.id</p>
+            <p>
+              <i class="bi bi-whatsapp text-success me-2"></i>
+              <a href="https://wa.me/6281916397936" target="_blank" class="text-decoration-none text-dark">Chat via WhatsApp</a>
+            </p>
+            <hr>
+            <h6 class="fw-bold mb-2">Ikuti Kami</h6>
+            <a href="https://www.facebook.com/SMPSMKBNB/?locale=id_ID" class="text-primary fs-4 me-3"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/smk.bnb/" class="text-danger fs-4 me-3"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-info fs-4"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-4">
+    <small>&copy; 2025 SMK Bangun Nusa Bangsa. All Rights Reserved.</small>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>
